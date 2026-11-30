@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Plus } from 'lucide-react';
 import { useTodos } from './hooks/useTodos';
 import { useTheme } from './hooks/useTheme';
 import { Header } from './components/Header';
@@ -157,7 +158,14 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-200">
+    <div className="relative min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-200">
+      {/* Ambient background glows for SaaS aesthetic */}
+      <div className="pointer-events-none fixed inset-0 overflow-hidden z-0">
+        <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-b from-indigo-500/10 via-violet-500/5 to-transparent blur-3xl rounded-full"></div>
+        <div className="absolute top-1/3 -left-40 w-[400px] h-[400px] bg-blue-500/5 dark:bg-indigo-600/5 blur-3xl rounded-full"></div>
+        <div className="absolute bottom-10 -right-40 w-[400px] h-[400px] bg-emerald-500/5 dark:bg-emerald-600/5 blur-3xl rounded-full"></div>
+      </div>
+
       {/* Navigation Header */}
       <Header
         theme={theme}
@@ -168,7 +176,7 @@ export default function App() {
       />
 
       {/* Main Content Area */}
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
+      <main className="relative z-10 flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
         {/* Statistics Dashboard */}
         <StatsCards stats={stats} />
 
@@ -211,11 +219,21 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="py-6 border-t border-slate-200/80 dark:border-slate-900 text-center text-xs text-slate-500 dark:text-slate-400">
+      <footer className="relative z-10 py-6 border-t border-slate-200/80 dark:border-slate-900 text-center text-xs text-slate-500 dark:text-slate-400">
         <p>
           TaskFlow • Fully private & client-side • Persistent in Browser LocalStorage
         </p>
       </footer>
+
+      {/* Floating Action Button (FAB) for Mobile Viewports */}
+      <button
+        onClick={handleOpenNewTask}
+        title="Add new task"
+        aria-label="Add new task"
+        className="sm:hidden fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-gradient-to-tr from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-lg shadow-indigo-600/40 active:scale-95 transition-transform cursor-pointer"
+      >
+        <Plus className="w-6 h-6 stroke-[2.5]" />
+      </button>
 
       {/* Modals */}
       <TaskModal

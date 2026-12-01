@@ -292,7 +292,7 @@ export function TaskModal({
               </button>
               <button
                 type="submit"
-                className="px-5 py-2 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-700 active:scale-[0.98] text-white shadow-md shadow-indigo-600/25 transition-all cursor-pointer"
+                className="px-5 py-2 rounded-xl text-sm font-bold bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white shadow-md shadow-blue-600/25 transition-all cursor-pointer"
               >
                 {isEditMode ? 'Update Task' : 'Add Task'}
               </button>

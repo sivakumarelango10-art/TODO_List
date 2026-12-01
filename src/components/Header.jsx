@@ -95,11 +95,11 @@ export function Header({
           {/* Primary New Task CTA */}
           <button
             onClick={onOpenNewTask}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-indigo-700 hover:from-indigo-500 hover:to-indigo-600 active:scale-[0.98] text-white font-semibold text-sm shadow-md shadow-indigo-600/25 hover:shadow-lg hover:shadow-indigo-600/35 transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-500 hover:to-blue-600 active:scale-[0.98] text-white font-semibold text-sm shadow-md shadow-blue-600/25 hover:shadow-lg hover:shadow-blue-600/35 transition-all cursor-pointer"
           >
             <Plus className="w-4 h-4 stroke-[2.5]" />
             <span className="hidden xs:inline">New Task</span>
-            <kbd className="hidden md:inline-block ml-0.5 px-1.5 py-0.5 text-[10px] font-semibold bg-indigo-500/40 rounded-md border border-indigo-400/30">
+            <kbd className="hidden md:inline-block ml-0.5 px-1.5 py-0.5 text-[10px] font-semibold bg-blue-500/40 rounded-md border border-blue-400/30">
               N
             </kbd>
           </button>

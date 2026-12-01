@@ -64,7 +64,7 @@ export function ConfirmModal({
             className={`px-5 py-2 rounded-xl text-sm font-semibold text-white shadow-md transition-all cursor-pointer ${
               isDanger
                 ? 'bg-rose-600 hover:bg-rose-700 shadow-rose-600/25'
-                : 'bg-indigo-600 hover:bg-indigo-700 shadow-indigo-600/25'
+                : 'bg-blue-600 hover:bg-blue-700 shadow-blue-600/25'
             }`}
           >
             {confirmText}

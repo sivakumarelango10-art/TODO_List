@@ -230,7 +230,7 @@ export default function App() {
         onClick={handleOpenNewTask}
         title="Add new task"
         aria-label="Add new task"
-        className="sm:hidden fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-gradient-to-tr from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-lg shadow-indigo-600/40 active:scale-95 transition-transform cursor-pointer"
+        className="sm:hidden fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-gradient-to-tr from-blue-600 to-blue-500 text-white flex items-center justify-center shadow-lg shadow-blue-600/40 active:scale-95 transition-transform cursor-pointer"
       >
         <Plus className="w-6 h-6 stroke-[2.5]" />
       </button>
